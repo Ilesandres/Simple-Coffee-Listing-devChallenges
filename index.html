@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <title>Simple Coffee Listing | devChallenges.io</title>
+    <link rel="stylesheet" href="globals.css" />
+    <link rel="stylesheet" href="styleguide.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="desktop">
+      <div class="overlap-group-wrapper">
+        <div class="overlap-group">
+          <header class="image-container">
+            <img
+              class="bg-cafe-lg"
+              src="./img/bg-cafe-lg.jpg"
+              alt="Coffee shop background"
+            />
+          </header>
+          <section class="main-container">
+            <div class="coffe-container">
+              <div class="vector" aria-hidden="true">
+                <img class="img" src="./img/vector.svg" alt="" />
+              </div>
+              <h1 class="title">Our Collections</h1>
+              <p class="description">
+                Introducing our Coffee Collection, a selection of unique coffees
+                from different roast types and origins, expertly roasted in
+                small batches and shipped fresh weekly.
+              </p>
+              <nav class="buttons" role="tablist">
+                <button
+                  id="all-products-btn"
+                  class="button active"
+                  role="tab"
+                  aria-selected="true"
+                  aria-controls="products-panel"
+                >
+                  <span class="text-wrapper">All Products</span>
+                </button>
+                <button
+                  id="available-products-btn"
+                  class="button"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="available-panel"
+                >
+                  <span class="text-wrapper">Available Now</span>
+                </button>
+              </nav>
+              <div
+                class="productos"
+                id="products-panel"
+                role="tabpanel"
+                aria-labelledby="all-products-tab"
+              >
+                <!-- <article class="product">
+                  <img
+                    class="capuccino"
+                    src="https://csyxkpbavpcrhwqhcpyy.supabase.co/storage/v1/object/public/assets/coffee-challenge/cappuccino.jpg"
+                    alt="Cappuccino coffee"
+                  />
+                  <div class="info">
+                    <h2 class="nombre">Cappuccino</h2>
+                    <div class="precio">
+                      <span class="text-wrapper-2">$5.20</span>
+                    </div>
+                  </div>
+                  <div class="valoracion">
+                    <div class="star-fill" aria-hidden="true">
+                      <img class="vector-2" src="./img/Star_fill.svg" alt="" />
+                    </div>
+                    <span class="ranking" aria-label="Rating 4.7 out of 5"
+                      >4.7</span
+                    >
+                    <span class="votes">(65 votes)</span>
+                  </div>
+                </article> -->
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </body>
+  <script src="./script.js"></script>
+</html>

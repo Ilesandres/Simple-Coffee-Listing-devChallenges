@@ -1,0 +1,303 @@
+.desktop {
+  background-color: #111315;
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+}
+
+.desktop .overlap-group-wrapper {
+  background-color: var(--colecci-n-1-color-fondo);
+  width: inherit;
+  height: inherit;
+}
+
+.desktop .overlap-group {
+  position: relative;
+  width: inherit;
+  height: inherit;
+}
+
+.desktop .image-container {
+  width: 100%;
+  height: 224px;
+  position: absolute;
+}
+
+.desktop .bg-cafe-lg {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 5.71;
+}
+
+.desktop .main-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 180px 140px;
+}
+
+.desktop .coffe-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 80px;
+  background-color: var(--colecci-n-1-color-contenedor);
+  border-radius: 10px;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.desktop .vector {
+  position: absolute;
+  width: 257px;
+  height: 153px;
+  top: 20px;
+  left: 50%;
+}
+
+.desktop .title {
+  position: relative;
+  width: fit-content;
+  font-family: var(--heading-font-family);
+  font-weight: var(--heading-font-weight);
+  color: #fff;
+  font-size: var(--heading-font-size);
+  letter-spacing: var(--heading-letter-spacing);
+  line-height: var(--heading-line-height);
+  font-style: var(--heading-font-style);
+}
+
+.desktop .description {
+  position: relative;
+  width: fit-content;
+  font-family: var(--body-font-family);
+  font-weight: var(--body-font-weight);
+  color: var(--colecci-n-1-color-secundario);
+  font-size: var(--body-font-size);
+  text-align: center;
+  letter-spacing: var(--body-letter-spacing);
+  line-height: var(--body-line-height);
+  font-style: var(--body-font-style);
+  width: 100%;
+  max-width: 500px;
+}
+
+.desktop .buttons {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  position: relative;
+}
+
+.desktop .button {
+  padding: 10px;
+  background-color: transparent;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.buttons button.active {
+  background-color: #6f768e;
+}
+
+.buttons .button:hover {
+  opacity: 0.9;
+}
+
+.desktop .text-wrapper {
+  position: relative;
+  width: max-content;
+  font-family: var(--body-font-family);
+  font-weight: var(--body-font-weight);
+  color: #fff;
+  font-size: var(--body-font-size);
+  text-align: center;
+  letter-spacing: var(--body-letter-spacing);
+  line-height: var(--body-line-height);
+  font-style: var(--body-font-style);
+}
+
+.desktop .productos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-around;
+  gap: 20px;
+  position: relative;
+  width: 100%;
+}
+
+.desktop .product {
+  display: flex;
+  flex-direction: column;
+  min-width: 300px;
+  max-width: 400px;
+  width: 100%;
+  align-items: flex-start;
+  gap: 10px;
+  position: relative;
+  opacity: 0;
+  animation: fadeIn 0.25s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.desktop .popular-tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: #f6c768;
+  color: #000;
+  font-size: var(--small-font-size);
+  padding: 5px 10px;
+  border-radius: 999px;
+}
+
+.desktop .picture {
+  width: 100%;
+}
+
+.desktop .capuccino {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.63;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.desktop .info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  width: 100%;
+}
+
+.desktop .nombre {
+  position: relative;
+  width: max-content;
+  font-family: var(--label-font-family);
+  font-weight: var(--label-font-weight);
+  color: #fff;
+  font-size: var(--label-font-size);
+  letter-spacing: var(--label-letter-spacing);
+  line-height: var(--label-line-height);
+  font-style: var(--label-font-style);
+}
+
+.desktop .precio {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 6px;
+  position: relative;
+  background-color: var(--colecci-n-1-color-price);
+  border-radius: 4px;
+}
+
+.desktop .text-wrapper-2 {
+  position: relative;
+  width: fit-content;
+  font-family: var(--price-font-family);
+  font-weight: var(--price-font-weight);
+  color: var(--colecci-n-1-color-fondo);
+  font-size: var(--price-font-size);
+  text-align: center;
+  letter-spacing: var(--price-letter-spacing);
+  line-height: var(--price-line-height);
+  font-style: var(--price-font-style);
+}
+
+.desktop .valoracion {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  position: relative;
+  width: 100%;
+}
+
+.desktop .star-fill {
+  position: relative;
+  width: 20px;
+  height: 20px;
+}
+
+.desktop .vector-2 {
+  width: inherit;
+  height: inherit;
+}
+
+.desktop .status {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+}
+
+.desktop .ranking {
+  position: relative;
+  width: fit-content;
+  font-family: var(--price-font-family);
+  font-weight: var(--price-font-weight);
+  color: #fff;
+  font-size: var(--price-font-size);
+  letter-spacing: var(--price-letter-spacing);
+  line-height: var(--price-line-height);
+  font-style: var(--price-font-style);
+}
+
+.desktop .votes {
+  position: relative;
+  width: fit-content;
+  font-family: var(--price-font-family);
+  font-weight: var(--price-font-weight);
+  color: var(--colecci-n-1-color-secundario);
+  font-size: var(--price-font-size);
+  letter-spacing: var(--price-letter-spacing);
+  line-height: var(--price-line-height);
+  font-style: var(--price-font-style);
+}
+
+.desktop .no-ratings {
+  position: relative;
+  width: fit-content;
+  font-family: var(--price-font-family);
+  font-weight: var(--price-font-weight);
+  color: var(--colecci-n-1-color-secundario);
+  font-size: var(--price-font-size);
+  letter-spacing: var(--price-letter-spacing);
+  line-height: var(--price-line-height);
+  font-style: var(--price-font-style);
+}
+
+.desktop .available-tag {
+  font-size: 12px;
+  color: #ed735d;
+  font-weight: bold;
+  text-wrap: nowrap;
+  display: flex;
+}
+
+@media only screen and (max-width: 768px) {
+  .desktop .main-container {
+    padding: 40px 20px;
+  }
+
+  .desktop .coffe-container {
+    padding: 60px 20px;
+  }
+}
